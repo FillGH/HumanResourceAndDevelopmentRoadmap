@@ -1,3 +1,7 @@
+Know what to know.
+Know how to grow.
+สร้างมาตรฐานการพัฒนาบุคลากรที่ใช้ร่วมกันได้ทั้งโรงงาน เชื่อมโยงความต้องการของธุรกิจ ความสามารถของบุคลากร มาตรฐานการทำงาน และหลักฐานการพัฒนา
+
 # Project Starter Development Kit
 
 > **v0.5 — Lean & Governed Agentic Development**
